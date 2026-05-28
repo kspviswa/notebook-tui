@@ -6,7 +6,7 @@
     "render": "remotion render src/index.ts NotebookRender --output out/video.mp4 --props public/timeline.json"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.301",
+    "@remotion/cli": "4.0.468",
     "@remotion/google-fonts": "4.0.301",
     "marked": "^18.0.0",
     "react": "^19.1.0",
